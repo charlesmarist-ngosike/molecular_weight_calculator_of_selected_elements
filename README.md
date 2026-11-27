@@ -72,3 +72,6 @@ Total molecular weight = 18.015 g/mol
 **Author**
 Charlesmarist Ngosike Ughachukwu
 
+##Project screenshot#
+![Calculator output]
+(calculator_output.png)
